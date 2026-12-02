@@ -275,4 +275,8 @@ NetExec Master Academy/
 ├── README.md
 ├── ROADMAP.md
 └── SECURITY.md
+<<<<<<< HEAD
 ```
+=======
+```
+>>>>>>> e631f33 (Initial release: NetExec Master Academy)
